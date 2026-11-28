@@ -2022,12 +2022,16 @@ a.view-tab:hover {
   }
 }
 
-@media (max-width: 560px) {
+@media (max-width: 1040px) {
   .topbar-right { gap: 6px; min-width: 0; }
   .topbar-left { min-width: 0; }
-  .demo-clock, .status-pill .pill-text { display: none; }
-  .topbar .select { max-width: 104px; }
+  .demo-clock { display: none; }
+  .topbar .select { max-width: 110px; }
   .topbar .nav-tab { padding: 0 6px; }
+}
+
+@media (max-width: 820px) {
+  .status-pill .pill-text { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
