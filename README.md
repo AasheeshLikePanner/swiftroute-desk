@@ -29,6 +29,17 @@ One loop, used three times a day:
 
 Refunds, damage and money disputes always go to a human. The app never replies to those on its own.
 
+## How big is the problem?
+
+Rough industry figures (all from logistics vendors, so treat them as the right size, not exact):
+
+- In India, **97%** of returned parcels start as a failed first delivery, and **60-65%** of online orders are cash on delivery. One returned parcel costs about **₹350** all in. ([ClickPost](https://www.clickpost.ai/blog/ecommerce-rto-statistics-india), [Amazon Shipping](https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin))
+- In the UAE, one logistics provider reports **20-30%** of cash-on-delivery orders fail the first time. ([Jeebly](https://jeebly.com/blogs/how-small-businesses-can-reduce-failed-deliveries-in-the-uae/))
+- In the UK, a failed delivery costs a retailer about **£12-14**. ([Post&Parcel](https://postandparcel.info/93399/news/e-commerce/true-cost-implications-failed-deliveries/))
+- **20-30%** of support contacts are "where is my order?". ([Branvas](https://branvas.com/blogs/news/wismo-benchmarks-where-is-my-order))
+
+For SwiftRoute's 500 parcels a day, if 20% fail the first time, that is about 100 repeat trips a day. The app has a page for this: **/problem**, with every source linked.
+
 ## Try it in 60 seconds
 
 1. Open the app. Click **Rider phone**.

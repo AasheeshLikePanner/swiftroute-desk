@@ -501,7 +501,7 @@ export async function processCustomerMessage(
       reply: null,
       parsed: rulesParsed,
       ignored: false,
-      message: 'No matching customer. Log the phone number or shipment ID.',
+      message: 'No customer matched. Include a shipment ID (like SR-JPR-0412) or the customer\'s phone number.',
     };
   }
 

@@ -96,8 +96,8 @@ export function RiskList({ city, onDone }: RiskListProps) {
             Before the run
           </h2>
           <p className="panel-sub" style={{ margin: '2px 0 0' }}>
-            {highRisk.length} high and {rows.length - highRisk.length} medium-risk deliveries. Deterministic and
-            explainable.
+            {highRisk.length} high and {rows.length - highRisk.length} medium-risk deliveries likely to fail today.
+            Tick the ones you want and send a confirmation request.
           </p>
         </div>
         <div className="panel-head-spacer" />

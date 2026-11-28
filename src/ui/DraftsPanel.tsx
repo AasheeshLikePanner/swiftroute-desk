@@ -170,8 +170,8 @@ export function DraftsPanel({
                 {message.edited && <span className="chip chip-info">Edited</span>}
                 {offline && message.status === 'draft' && <span className="chip chip-warn">Offline</span>}
                 {segments.segments > 1 && (
-                  <span className="chip" title={`${segments.unicode ? 'Unicode' : 'GSM'} SMS`}>
-                    {segments.segments} SMS segments
+                  <span className="chip" title="One SMS holds 160 English letters or 70 Hindi letters. Longer messages are split into parts, and each part is billed as one SMS.">
+                    {segments.segments} SMS parts
                   </span>
                 )}
                 <div className="panel-head-spacer" />

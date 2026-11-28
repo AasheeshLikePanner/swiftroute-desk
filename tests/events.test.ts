@@ -321,7 +321,7 @@ describe('customer message engine', () => {
     });
     expect(result.inbound?.needsHuman).toBe(true);
     expect(result.reply).toBeNull();
-    expect(result.message).toMatch(/No matching customer/i);
+    expect(result.message).toMatch(/No customer matched/i);
   });
 
   it('E13: delivered-but-not-received is a human complaint', async () => {

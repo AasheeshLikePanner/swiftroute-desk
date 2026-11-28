@@ -3,6 +3,7 @@ import { ToastProvider } from './ui/Toast';
 import Desk from './ui/Desk';
 import RiderPhone from './ui/RiderPhone';
 import HowItWorks from './ui/HowItWorks';
+import Problem from './ui/Problem';
 
 export function App() {
   return (
@@ -18,6 +19,7 @@ export function App() {
           }
         />
         <Route path="/how-it-works" element={<HowItWorks />} />
+        <Route path="/problem" element={<Problem />} />
         <Route path="*" element={<Desk />} />
       </Routes>
     </ToastProvider>

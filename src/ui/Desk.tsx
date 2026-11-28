@@ -482,6 +482,8 @@ export default function Desk() {
       <footer className="desk-footer">
         <span>All data is synthetic. No login, no real messages are sent.</span>
         <div className="panel-head-spacer" />
+        <Link to="/problem">The problem</Link>
+        <span>·</span>
         <Link to="/how-it-works">How it works</Link>
         <span>·</span>
         <a href="/rider" target="_blank" rel="noreferrer">
