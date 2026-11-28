@@ -574,7 +574,8 @@ export async function processCustomerMessage(
 
   const primary = factsShipments[0];
   if (!primary) parsed.needsHuman = true;
-  const lang: Lang = customer.lang;
+  // Reply in the language the customer just wrote in; fall back to their saved language.
+  const lang: Lang = parsed.lang || customer.lang;
   const windowMode =
     parsed.intent === 'where_is_my_order'
       ? 'wismo'

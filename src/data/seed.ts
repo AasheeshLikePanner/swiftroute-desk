@@ -95,8 +95,8 @@ function pick<T>(rng: () => number, arr: T[]): T {
 
 function langFor(rng: () => number): Lang {
   const r = rng();
-  if (r < 0.45) return 'hinglish';
-  if (r < 0.75) return 'hi';
+  if (r < 0.2) return 'hinglish';
+  if (r < 0.32) return 'hi';
   return 'en';
 }
 
