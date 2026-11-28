@@ -8,7 +8,7 @@ Built for a take-home challenge about a made-up courier called SwiftRoute: 3 cit
 
 > All data is fake. No real SMS or WhatsApp message is ever sent.
 
-**Live demo:** see the link in the GitHub "About" box on the right.
+**Live demo: https://swiftroute-desk.vercel.app**
 No login. No install.
 
 ---
