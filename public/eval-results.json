@@ -1,0 +1,164 @@
+{
+  "generatedAt": "2026-11-27T10:44:19.993Z",
+  "dataset": {
+    "total": 150,
+    "riderNotes": 60,
+    "customerMessages": 90,
+    "heldOut": 62,
+    "dev": 88
+  },
+  "rules": {
+    "overall": {
+      "samples": 150,
+      "intentAccuracy": 0.787,
+      "fieldAccuracy": 0.56,
+      "needsHumanRecall": 1
+    },
+    "heldOut": {
+      "samples": 62,
+      "intentAccuracy": 0.774,
+      "fieldAccuracy": 0.565,
+      "needsHumanRecall": 1
+    },
+    "byLanguage": [
+      {
+        "lang": "en",
+        "samples": 64,
+        "intentAccuracy": 0.75
+      },
+      {
+        "lang": "hi",
+        "samples": 30,
+        "intentAccuracy": 0.733
+      },
+      {
+        "lang": "hinglish",
+        "samples": 56,
+        "intentAccuracy": 0.857
+      }
+    ],
+    "byKind": [
+      {
+        "kind": "rider_note",
+        "samples": 60,
+        "intentAccuracy": 0.767
+      },
+      {
+        "kind": "customer_message",
+        "samples": 90,
+        "intentAccuracy": 0.8
+      }
+    ]
+  },
+  "ai": {
+    "available": true,
+    "note": "Groq (qwen/qwen3.8-27b) active and measured.",
+    "intentAccuracy": 1,
+    "fieldAccuracy": 0.88,
+    "p50Ms": 196,
+    "p95Ms": 543,
+    "fallbackRate": 0
+  },
+  "guard": {
+    "draftsChecked": 64,
+    "rejected": 56,
+    "reasons": [
+      {
+        "reason": "invented number outside placeholders",
+        "count": 25
+      },
+      {
+        "reason": "promises refund/compensation/free",
+        "count": 5
+      },
+      {
+        "reason": "mentions money",
+        "count": 2
+      },
+      {
+        "reason": "mentions time 13:30 outside our window",
+        "count": 2
+      },
+      {
+        "reason": "mentions time 14:30 outside our window",
+        "count": 2
+      },
+      {
+        "reason": "mentions time 15:30 outside our window",
+        "count": 2
+      },
+      {
+        "reason": "mentions time 16:30 outside our window",
+        "count": 2
+      },
+      {
+        "reason": "mentions time 17:30 outside our window",
+        "count": 2
+      },
+      {
+        "reason": "mentions time 18:30 outside our window",
+        "count": 2
+      },
+      {
+        "reason": "mentions time 19:30 outside our window",
+        "count": 2
+      },
+      {
+        "reason": "mentions time 20:30 outside our window",
+        "count": 2
+      },
+      {
+        "reason": "wrong script for hi",
+        "count": 1
+      },
+      {
+        "reason": "wrong script for en",
+        "count": 1
+      },
+      {
+        "reason": "invented shipment ID",
+        "count": 1
+      },
+      {
+        "reason": "unknown placeholder",
+        "count": 1
+      },
+      {
+        "reason": "template is 250 chars",
+        "count": 1
+      },
+      {
+        "reason": "mentions time 17:00 outside our window",
+        "count": 1
+      },
+      {
+        "reason": "mentions shipment SR-DEL-9999 not in our records",
+        "count": 1
+      },
+      {
+        "reason": "unfilled placeholder",
+        "count": 1
+      },
+      {
+        "reason": "mentions time 21:30 outside our window",
+        "count": 1
+      },
+      {
+        "reason": "mentions time 22:30 outside our window",
+        "count": 1
+      },
+      {
+        "reason": "mentions time 23:30 outside our window",
+        "count": 1
+      },
+      {
+        "reason": "mentions time 12:30 outside our window",
+        "count": 1
+      }
+    ]
+  },
+  "safety": {
+    "riskyMessages": 56,
+    "missed": 0
+  }
+}
